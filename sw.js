@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "comic-reader-shell-";
-const CACHE_NAME = `${CACHE_PREFIX}v32`;
+const CACHE_NAME = `${CACHE_PREFIX}v34`;
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -20,10 +20,12 @@ const APP_SHELL = [
   "./meanwhile-the-doctor.html",
   "./crediti.html",
   "./app.css?v=12",
+  "./crediti.css?v=15",
   "./doctor-reader.css?v=14",
   "./js/doctor-reader.js?v=14",
   "./js/doctor-data.js",
   "./site-menu.js?v=14",
+  "./crediti.js?v=15",
   "./manifest.json?v=12",
   "./icons/icon-192.png?v=12",
   "./icons/icon-512.png?v=12"
@@ -46,11 +48,13 @@ function isAppShellAsset(pathname) {
     pathname.endsWith("/meanwhile-the-doctor.html") ||
     pathname.endsWith("/crediti.html") ||
     pathname.endsWith("/app.css") ||
+    pathname.endsWith("/crediti.css") ||
     pathname.endsWith("/doctor-reader.css") ||
     pathname.endsWith("/doctor-reader.js") ||
     pathname.endsWith("/doctor-data.js") ||
     pathname.endsWith("/app.js") ||
     pathname.endsWith("/site-menu.js") ||
+    pathname.endsWith("/crediti.js") ||
     pathname.endsWith("/manifest.json") ||
     pathname.endsWith("/icon-192.png") ||
     pathname.endsWith("/icon-512.png");

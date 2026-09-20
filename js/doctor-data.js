@@ -85,6 +85,12 @@ export const DOCTOR_EPISODE = Object.freeze({
       width: 1536,
       height: 1024,
       alt: "In palestra, un uomo biondo si allena a un cavo mentre un uomo calvo in tuta verde lo incita e un terzo uomo osserva."
+    },
+    {
+      src: encodeURI("./tavole/Meanwhile The Doctor/PG15.jpeg"),
+      width: 486,
+      height: 1024,
+      alt: "Tre scene al tramonto: un camion ristorante chiamato El Barco Lo Zozzone, un uomo in uniforme e sombrero che cucina, e Batman e Catwoman a tavola con gli altri clienti."
     }
   ])
 });

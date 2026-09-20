@@ -40,7 +40,7 @@ export const VOLUMES = [
     short: "S5",
     name: "Batman Dimension",
     folder: "Batman 5 - Batman Dimension",
-    pages: 7
+    pages: 31
   }
 ];
 

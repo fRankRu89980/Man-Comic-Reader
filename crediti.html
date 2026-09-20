@@ -16,6 +16,7 @@
   <link rel="icon" href="./icons/icon-192.png?v=12" type="image/png" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png?v=12" />
   <link rel="stylesheet" href="./app.css?v=12" />
+  <link rel="stylesheet" href="./crediti.css?v=15" />
 </head>
 <body class="credits-page">
   <video id="bg-video" autoplay muted loop playsinline preload="metadata">
@@ -79,7 +80,7 @@
       <span class="stories-badge">Ciakkara Records</span>
       <h1 class="credits-title">Crediti</h1>
       <p class="credits-intro">
-        Una sezione dedicata ai titoli di coda, ai ringraziamenti e a tutto il materiale svolto attualmente
+        Una sezione dedicata ai titoli di coda, ai ringraziamenti e al lavoro svolto per realizzare il progetto.
       </p>
       <div class="stories-actions">
         <a class="credits-back-link" href="./index.html">Torna al Comic Reader</a>
@@ -97,22 +98,27 @@
         <video
           class="credits-player-video"
           id="credits-video-player"
-          preload="none"
+          preload="metadata"
           poster="./assets/credits-poster.png"
+          playsinline
+          controls
+          aria-label="Video dei crediti"
+          aria-describedby="credits-player-status"
         >
           <source src="./videos/crediti.mp4" type="video/mp4" />
           Il tuo browser non supporta il video HTML5.
         </video>
 
-        <div class="theme-song-player-shell" aria-label="Controlli video crediti">
+        <div class="theme-song-player-shell" role="group" aria-label="Controlli video crediti" hidden>
           <button
             class="theme-song-control theme-song-play"
             id="credits-play"
             type="button"
             aria-label="Riproduci video crediti"
             aria-pressed="false"
+            aria-controls="credits-video-player"
           >
-            <span class="theme-song-control-icon" id="credits-play-icon">&#9654;</span>
+            <span class="theme-song-control-icon" id="credits-play-icon" aria-hidden="true">&#9654;</span>
           </button>
           <div class="theme-song-progress-block">
             <div class="theme-song-time" id="credits-time">00:00 / 00:00</div>
@@ -125,6 +131,8 @@
               value="0"
               step="0.1"
               aria-label="Avanzamento video crediti"
+              aria-controls="credits-video-player"
+              disabled
             />
           </div>
           <button
@@ -133,10 +141,12 @@
             type="button"
             aria-label="Attiva o disattiva audio"
             aria-pressed="false"
+            aria-controls="credits-video-player"
           >
-            <span class="theme-song-control-icon" id="credits-mute-icon">&#128266;</span>
+            <span class="theme-song-control-icon" id="credits-mute-icon" aria-hidden="true">&#128266;</span>
           </button>
         </div>
+        <p class="credits-player-status" id="credits-player-status" role="status" aria-live="polite"></p>
       </section>
     </section>
 
@@ -158,6 +168,6 @@
   </main>
 
   <script src="./site-menu.js?v=14" defer></script>
-  <script src="./crediti.js?v=12" defer></script>
+  <script src="./crediti.js?v=15" defer></script>
 </body>
 </html>

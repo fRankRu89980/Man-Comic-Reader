@@ -1,0 +1,48 @@
+.credits-page .credits-video-section .theme-song-card {
+  margin-inline: auto;
+  padding: 16px;
+}
+
+.credits-page .credits-player-video {
+  aspect-ratio: 36 / 31;
+  height: auto;
+  max-height: 72dvh;
+  object-fit: contain;
+}
+
+.credits-page .theme-song-player-shell[hidden] {
+  display: none;
+}
+
+.credits-page .theme-song-progress:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}
+
+.credits-player-status {
+  min-height: 0;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.credits-player-status:empty {
+  display: none;
+}
+
+.credits-player-status.is-error {
+  color: #ffdb4d;
+}
+
+@media (max-width: 600px) {
+  .credits-page .credits-video-section .theme-song-card {
+    padding: 10px;
+  }
+
+  .credits-page .credits-player-video {
+    max-height: none;
+  }
+}
+
