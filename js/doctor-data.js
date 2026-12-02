@@ -91,6 +91,18 @@ export const DOCTOR_EPISODE = Object.freeze({
       width: 486,
       height: 1024,
       alt: "Tre scene al tramonto: un camion ristorante chiamato El Barco Lo Zozzone, un uomo in uniforme e sombrero che cucina, e Batman e Catwoman a tavola con gli altri clienti."
+    },
+    {
+      src: encodeURI("./tavole/Meanwhile The Doctor/PG16.jpeg"),
+      width: 941,
+      height: 1672,
+      alt: "Un post sui social mostra una donna che si scatta un selfie in palestra mentre un militare in uniforme posa alle sue spalle. Sotto compaiono i commenti."
+    },
+    {
+      src: encodeURI("./tavole/Meanwhile The Doctor/PG17.jpeg"),
+      width: 1024,
+      height: 1536,
+      alt: "In un centro commerciale, un militare in uniforme punta una banana verso un gruppo di ragazzi che alzano le mani."
     }
   ])
 });

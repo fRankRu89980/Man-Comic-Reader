@@ -40,17 +40,28 @@ export const VOLUMES = [
     short: "S5",
     name: "Batman Dimension",
     folder: "Batman 5 - Batman Dimension",
-    pages: 31
+    pages: 55,
+    skippedPages: [31]
+  },
+  {
+    code: "Vol. VI",
+    short: "S6",
+    name: "(Non) è un paese per stroppiati",
+    folder: "Batman 6 - (Non) è un paese per stroppiati",
+    pages: 8
   }
 ];
 
 // Elenco piatto delle tavole: ogni voce conosce il proprio volume.
-export const PAGES = VOLUMES.flatMap((volume, volumeIndex) =>
-  Array.from({ length: volume.pages }, (_, i) => ({
-    src: encodeURI(`./tavole/${volume.folder}/PG${i}.jpeg`),
-    volumeIndex
-  }))
-);
+export const PAGES = VOLUMES.flatMap((volume, volumeIndex) => {
+  const skippedPages = volume.skippedPages ?? [];
+  return Array.from({ length: volume.pages + skippedPages.length }, (_, i) => i)
+    .filter(pageNumber => !skippedPages.includes(pageNumber))
+    .map(pageNumber => ({
+      src: encodeURI(`./tavole/${volume.folder}/PG${pageNumber}.jpeg`),
+      volumeIndex
+    }));
+});
 
 // Indice (0-based) della prima tavola di ogni volume, calcolato.
 export const VOLUME_STARTS = VOLUMES.reduce((starts, volume, i) => {
